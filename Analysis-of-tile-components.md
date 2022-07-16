@@ -4,6 +4,7 @@
 ## Background
 
 |Description | Colour variant | Number |
+| ----------------------------- | -------------- | ------ |
 
 ## Border
 
@@ -16,9 +17,9 @@
 | Diamond with square cutout | Orange | 4| 
 | Diamond with square cutout | Pink | 2 |
 | Diamond with square cutout | Brown | 2 | 
-| Frilly diamond | | | 
-| Frilly diamond | | |  
-
+| Frilly diamond | Cream | 2 | 
+| Frilly diamond | Orange | 2 |  
+| Frilly diamond | Pink | 2  | 
 
 
 ## Highlight image
