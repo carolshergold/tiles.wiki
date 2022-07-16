@@ -1,4 +1,5 @@
-Based on image ![a game of tiles in its initial state](https://github.com/carolshergold/tiles/blob/main/docs/2022-07-16_initial_state.png)
+# Analysis of tile components
+ ![a game of tiles in its initial state](https://github.com/carolshergold/tiles/blob/main/docs/2022-07-16_initial_state.png)
 
 ## Background
 
@@ -11,7 +12,8 @@ Based on image ![a game of tiles in its initial state](https://github.com/carols
 
 ## Highlight image
 
-|Description | Colour variant | Number |
+|Description       | Colour variant | Number |
+| ---------------- | -------------- | ------ |
 | 4 joined circles | Cream | 4 |
 | 4 joined circles | Brown | 4 |
 | 4 hearts | Orange | 4 |
@@ -20,3 +22,8 @@ Based on image ![a game of tiles in its initial state](https://github.com/carols
 | 5 diamonds | Orange | 6|
 | 5 diamonds | Cream | 2 |
 | 5 diamonds | Pink | 4 |
+
+Note how the elements can interact causing "phantom" patterns such as the apparent 4 arrows in:
+ ![single tile](https://github.com/carolshergold/tiles/blob/main/docs/tile_showing_illusory_pattern.png)
+
+They are actually composed of a "5 diamonds" of colour orange, displayed over a checkerboard background with an orange diamond background
