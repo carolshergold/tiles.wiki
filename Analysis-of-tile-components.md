@@ -8,6 +8,17 @@
 ## Border
 
 |Description | Colour variant | Number |
+| ----------------------------- | -------------- | ------ |
+| Square frame bevelled corners | Pink | 4 |
+| Square frame bevelled corners | Brown | 6 |
+| Square frame bevelled corners | Orange | 4 |
+| Square frame bevelled corners | Cream | 2 |
+| Diamond with square cutout | Orange | 4| 
+| Diamond with square cutout | Pink | 2 |
+| Diamond with square cutout | Brown | 2 | 
+| Frilly diamond | | | 
+| Frilly diamond | | |  
+
 
 
 ## Highlight image
