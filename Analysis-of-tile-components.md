@@ -49,9 +49,10 @@
 
 The backgrounds are the hardest to identity when the game is in its initial state. This is an image of the board with only background elements showing:
 
- ![Board showing only background elements](https://github.com/carolshergold/tiles/blob/main/docs/22-07-16_background_elements_only.png)
+ ![Board showing only background elements](https://github.com/carolshergold/tiles/blob/main/docs/2022-07-16_background_elements_only.png)
 
 Note how the elements can interact causing "phantom" patterns such as the apparent 4 arrows in:
+
  ![single tile](https://github.com/carolshergold/tiles/blob/main/docs/tile_showing_illusory_pattern.png)
 
 They are actually composed of a "5 diamonds" of colour orange, displayed over a checkerboard background with an orange diamond frame
