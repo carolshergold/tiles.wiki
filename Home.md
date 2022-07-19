@@ -1,24 +1,30 @@
+### Iteration 1 - a basic design for a Tileset
+*Technologies used: HTML and CSS*
 
-### Component 1 - game play
+The key feature of Tiles is that each tile is built up of a number (3 or 4) of elements drawn from a pool of possible elements, and with a set of colours that are used across the elements.
 
-- The basic game play elements are:
-- - initial random "challenge" tile is automatically selected at the start of the game
-- - the user selects a "match" tile by clicking on it
-- - comparison of elements for "challenge" and "match" tiles
-- - if no element matches, then a message is displayed and the streak is set to 0. User must pick a new challenge tile to start again
-- - if one or more elements match, then the matching elements are removed from the 2 tiles. The streak counter is incremented, and the "match" tile is set as the "challenge" tile and the game continues
-- - when a tile has no elements left, it is displayed as a grey box. If the match tile is in this state, a message is displayed to let the user know they can pick any tile they wish
-- - when all tiles are blank then the game is over and the streak details are displayed
+I've come up with a simple design in CSS built as 3 layers, each in its own div:
 
-### Component 2 - CSS styling of UI
+- a background layer colouring the entire cell
+- a square on top of the background layer
+- a smaller square offset against the middle layer 
 
-### Component 3 - Generating tile elements
+The colour palette is applied through CSS classes.
 
-I'm *assuming* that the tile elements are being created algorithmically using some kind of generative logic so that they will look different each day. I have only played the game on a few days, so have not built up a clear idea of the variety of visual variations.
+Each element can be independently hidden by applying a `matched` CSS class to the div, which applies `display: none` to the div.
 
-My first thought about how to do this using pure CSS images. Cell components would be defined in a class. The style for the components could then be varied by passing in parameters to the class. The matching could then be handled by comparing the classes of the cells. When elements matched, the matching classes would be removed.
+It's similar in feel to the Tileset [New Haven](https://github.com/carolshergold/tiles/blob/main/docs/Tileset_New_Haven.png).
 
-The colour palette could also be applied through CSS classes, and varied algorithmically again.
+#### Limitations and next steps
+At this stage, there are only 14 cells rather than the full 30. Each cell has been manually added to the HTML, and had its styles applied by hand.
+
+The next step is to generate a full set of cells programatically. 
+
+In order for the gameplay of Tiles to work, each element+style combo has to be paired so that matching can take place. Styles need to be randomised for each new game play, but in a way that ensures that the matching takes place.
+
+Once the cells have been generated, they need to be rendered as HTML
+
+I'm assuming that each rendered cell will represent an object of class Cell, and that the game play mechanics will take place within the objects and then be rendered into HTML from there.
 
 
 
