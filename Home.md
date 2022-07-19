@@ -1,6 +1,8 @@
 ### Iteration 1 - a basic design for a Tileset
 *Technologies used: HTML and CSS*
 
+![Tiles Clone v1](https://github.com/carolshergold/tiles/blob/main/docs/Tiles_clone_v1.png)
+
 The key feature of Tiles is that each tile is built up of a number (3 or 4) of elements drawn from a pool of possible elements, and with a set of colours that are used across the elements.
 
 I've come up with a simple design in CSS built as 3 layers, each in its own div:
@@ -20,11 +22,11 @@ At this stage, there are only 14 cells rather than the full 30. Each cell has be
 
 The next step is to generate a full set of cells programatically. 
 
-In order for the gameplay of Tiles to work, each element+style combo has to be paired so that matching can take place. Styles need to be randomised for each new game play, but in a way that ensures that the matching takes place.
+In order for the gameplay of Tiles to work, each element+style combo has to be paired so that matching can take place. 
 
 Once the cells have been generated, they need to be rendered as HTML
 
-I'm assuming that each rendered cell will represent an object of class Cell, and that the game play mechanics will take place within the objects and then be rendered into HTML from there.
+I'm assuming that each rendered cell will represent an object of class Cell, and that the game play mechanics will take place within the objects and then be rendered to HTML from there.
 
 
 
