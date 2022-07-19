@@ -1,4 +1,3 @@
-# Tiles game play
 
 The basic game play elements are:
 
